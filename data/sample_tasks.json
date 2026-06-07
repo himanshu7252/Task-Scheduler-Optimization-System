@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Fix login bug",
+    "priority": 10,
+    "deadline": 3,
+    "execution_time": 2,
+    "profit": 150
+  },
+  {
+    "name": "Design API contracts",
+    "priority": 9,
+    "deadline": 4,
+    "execution_time": 2,
+    "profit": 120
+  },
+  {
+    "name": "Refactor scheduler",
+    "priority": 8,
+    "deadline": 6,
+    "execution_time": 3,
+    "profit": 110
+  },
+  {
+    "name": "Write unit tests",
+    "priority": 7,
+    "deadline": 8,
+    "execution_time": 3,
+    "profit": 90
+  },
+  {
+    "name": "Prepare deployment script",
+    "priority": 5,
+    "deadline": 7,
+    "execution_time": 2,
+    "profit": 70
+  },
+  {
+    "name": "Implement cache layer",
+    "priority": 6,
+    "deadline": 10,
+    "execution_time": 4,
+    "profit": 140
+  },
+  {
+    "name": "Code review",
+    "priority": 4,
+    "deadline": 9,
+    "execution_time": 1,
+    "profit": 40
+  },
+  {
+    "name": "Update documentation",
+    "priority": 3,
+    "deadline": 12,
+    "execution_time": 2,
+    "profit": 35
+  }
+]

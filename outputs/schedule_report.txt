@@ -1,0 +1,30 @@
+Task Scheduler Optimization System Report
+========================================
+Input tasks: 8
+Naive completed: 2
+Naive missed: 6
+Naive total profit: 270
+Optimized completed: 5
+Optimized missed: 0
+Optimized total profit: 485
+Profit gain: 215
+Missed task reduction: 6
+
+Optimized greedy heap schedule
+----------------------------------------
+  0 -> 2   | Fix login bug            | deadline=3   | priority=10 | completed
+  2 -> 4   | Design API contracts     | deadline=4   | priority=9  | completed
+  4 -> 5   | Code review              | deadline=9   | priority=4  | completed
+  5 -> 9   | Implement cache layer    | deadline=10  | priority=6  | completed
+  9 -> 11  | Update documentation     | deadline=12  | priority=3  | completed
+
+Naive priority-first schedule
+----------------------------------------
+  0 -> 2   | Fix login bug            | deadline=3   | priority=10 | completed
+  2 -> 4   | Design API contracts     | deadline=4   | priority=9  | completed
+  4 -> 7   | Refactor scheduler       | deadline=6   | priority=8  | missed
+  7 -> 10  | Write unit tests         | deadline=8   | priority=7  | missed
+ 10 -> 14  | Implement cache layer    | deadline=10  | priority=6  | missed
+ 14 -> 16  | Prepare deployment script | deadline=7   | priority=5  | missed
+ 16 -> 17  | Code review              | deadline=9   | priority=4  | missed
+ 17 -> 19  | Update documentation     | deadline=12  | priority=3  | missed

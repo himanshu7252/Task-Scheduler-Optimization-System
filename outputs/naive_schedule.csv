@@ -1,0 +1,9 @@
+task_name,priority,deadline,execution_time,profit,start_time,end_time,status,lateness,reason
+Fix login bug,10,3,2,150,0,2,completed,0,
+Design API contracts,9,4,2,120,2,4,completed,0,
+Refactor scheduler,8,6,3,110,4,7,missed,1,Missed deadline by 1 time unit(s).
+Write unit tests,7,8,3,90,7,10,missed,2,Missed deadline by 2 time unit(s).
+Implement cache layer,6,10,4,140,10,14,missed,4,Missed deadline by 4 time unit(s).
+Prepare deployment script,5,7,2,70,14,16,missed,9,Missed deadline by 9 time unit(s).
+Code review,4,9,1,40,16,17,missed,8,Missed deadline by 8 time unit(s).
+Update documentation,3,12,2,35,17,19,missed,7,Missed deadline by 7 time unit(s).

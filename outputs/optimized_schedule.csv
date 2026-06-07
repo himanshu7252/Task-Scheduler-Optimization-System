@@ -1,0 +1,6 @@
+task_name,priority,deadline,execution_time,profit,start_time,end_time,status,lateness,reason
+Fix login bug,10,3,2,150,0,2,completed,0,
+Design API contracts,9,4,2,120,2,4,completed,0,
+Code review,4,9,1,40,4,5,completed,0,
+Implement cache layer,6,10,4,140,5,9,completed,0,
+Update documentation,3,12,2,35,9,11,completed,0,
